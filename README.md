@@ -32,7 +32,36 @@ Measured:
 Models: qwen2.5:3b, llama3.2:3b, qwen2.5:7b and llama3.1:8b, through Ollama.
 
 ## Results
-To be filled after the run.
+200 questions (163 bridge, 37 comparison), MacBook, Ollama, temperature 0. Interval: paired bootstrap over questions.
+
+| Model | EM answer only | EM with citations | Δ EM [95% CI] | Citation P | Citation R | Citation F1 | Passes check | EM if passed | EM if failed |
+|---|---|---|---|---|---|---|---|---|---|
+| llama3.1:8b | 0.500 | 0.515 | +0.015 [−0.030, +0.055] | 0.726 | 0.467 | 0.544 | 81.5% | 0.528 | 0.459 |
+| qwen2.5:7b | 0.500 | 0.510 | +0.010 [−0.025, +0.045] | 0.663 | 0.464 | 0.524 | 75.0% | 0.553 | 0.380 |
+| llama3.2:3b | 0.400 | 0.440 | +0.040 [+0.000, +0.085] | 0.502 | 0.487 | 0.473 | 77.5% | 0.465 | 0.356 |
+| qwen2.5:3b | 0.410 | 0.195 | −0.215 [−0.280, −0.155] | 0.469 | 0.300 | 0.348 | 38.0% | 0.382 | 0.081 |
+
+Full table, including F1, formatting failures and the split by question type: `results/summary.md`.
+
+**What the numbers say**
+1. **Asking for citations costs nothing for three of the four models.** The change in exact match is within ±0.04 and
+   the interval includes zero (llama3.2:3b just touches it). Answer length is the same in both modes (about two words).
+2. **It breaks the smallest Qwen.** qwen2.5:3b loses 0.215 EM (F1 0.520 → 0.249). This is not a formatting problem: its
+   JSON is always valid and its answers stay short. It gives a *different* answer in 123 of 200 questions, usually one
+   taken from a single cited paragraph, so the extra task disturbs the two-hop reasoning itself.
+3. **Citations are precise but incomplete.** The better models cite mostly correct sentences (precision 0.66–0.73) but
+   find fewer than half of the gold sentences (recall 0.47). They cite about 1.6–1.7 sentences where the gold set has
+   2 or more, so one hop of the evidence is usually missing.
+4. **"Right answer, wrong source" is rare:** 3–4.5% of answers are correct while citing no gold sentence.
+5. **The code check is a useful signal, not a gate.** Answers that pass are right more often than answers that fail
+   (+0.07 to +0.30 EM), and the gap is largest exactly where the model is weakest (qwen2.5:3b: 0.382 vs 0.081). But
+   even passing answers are wrong about half the time, so the check can route answers to review; it cannot certify them.
+6. **Comparison questions are easier to cite than bridge questions** (citation F1 0.41–0.67 vs 0.33–0.52), because
+   both entities are named in the question.
+
+**Limits.** One sample of 200 dev questions, one prompt, one run per model at temperature 0; exact match undercounts
+correct paraphrases; the gold supporting sentences are the minimum evidence, so a sensible extra citation lowers
+precision. Model sizes are small and quantised (Ollama defaults).
 
 ## Run
 ```bash
