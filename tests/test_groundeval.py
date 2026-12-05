@@ -45,3 +45,27 @@ def test_run_resumes_and_summarises(tmp_path):
     assert calls == [False, True]
     r = summarise(str(tmp_path), str(sample))["stub:1b"]
     assert r["em_cite"] == 1 and r["check_coverage"] == 1 and r["cite_p"] == 1
+
+
+def test_ablation_runs_three_conditions(tmp_path):
+    from groundeval import ablation as A
+    ex = D._normalise(EX)
+    sample = tmp_path / "s.jsonl"; sample.write_text(json.dumps(ex) + "\n")
+    base = tmp_path / "base"; (base / "raw").mkdir(parents=True)
+    (base / "raw" / "m.jsonl").write_text(json.dumps({"id": "q1", "model": "m", "plain": "Paris", "answer": "Lyon",
+                                                      "citations": ["P1S1"], "valid_json": True}) + "\n")
+
+    def fake(model, system, user, json_mode):
+        if "Answer: Paris" in user:
+            return '{"citations": ["P2S1", "P1S2"]}'
+        if "citations" in user:
+            return '{"citations": ["P2S1"], "answer": "Paris"}'
+        return '{"answer": "Paris"}'
+
+    out = tmp_path / "abl"
+    A.run_model("m", [ex], {"q1": "Paris"}, str(out), ask=fake)
+    A.run_model("m", [ex], {"q1": "Paris"}, str(out), ask=fake)  # resume: no duplicate rows
+    assert len((out / "raw" / "m.jsonl").read_text().splitlines()) == 1
+    r = A.summarise(str(out), str(base), str(sample))["m"]
+    assert r["json_only"]["em"] == 1 and r["cite_joint"]["em"] == 0 and r["cite_first"]["em"] == 1
+    assert r["two_step"]["cite_f1"] == 1 and r["two_step"]["passes"] == 1

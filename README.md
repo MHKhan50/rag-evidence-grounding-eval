@@ -63,10 +63,17 @@ Full table, including F1, formatting failures and the split by question type: `r
 correct paraphrases; the gold supporting sentences are the minimum evidence, so a sensible extra citation lowers
 precision. Model sizes are small and quantised (Ollama defaults).
 
+## Ablation (in progress)
+The citation prompt changes three things at once: JSON output, a second task, and the order (answer before evidence).
+`groundeval.ablation` separates them on the same 200 questions: **JSON only** (no citations), **cite first** (evidence
+listed before the answer) and **two-step** (the plain answer is fixed, then the model cites it). Results:
+`results/ablation/summary.md`.
+
 ## Run
 ```bash
 bash scripts/run_mac.sh                 # tests, data download, four models, summary (resumable)
 PYTHONPATH=src python3 -m groundeval.run --summarise-only     # re-score existing replies
+bash scripts/run_ablation_mac.sh        # ablation, after the main run
 ```
 Outputs: `results/raw/<model>.jsonl` (every reply: question id, answers, citations; no dataset text),
 `results/summary.md` and `summary.json`.
