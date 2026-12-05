@@ -1,0 +1,200 @@
+{"id": "5a79fc8b5542994f819ef114", "model": "qwen2.5:3b", "plain": "Karakoram", "answer": "Karakoram", "citations": ["P2S1", "P3S2"], "valid_json": true}
+{"id": "5a89810655429946c8d6e929", "model": "qwen2.5:3b", "plain": "1.5 miles", "answer": "South Branch of the Nashua River", "citations": ["P9S1"], "valid_json": true}
+{"id": "5ab82fe155429919ba4e225a", "model": "qwen2.5:3b", "plain": "PPA", "answer": "PPA, Pattugliatore Polivalente d'Altura", "citations": ["P3S2"], "valid_json": true}
+{"id": "5ab8cd3d5542991b5579f009", "model": "qwen2.5:3b", "plain": "by drawing the name out of a hat", "answer": "<short answer>", "citations": ["P5S2"], "valid_json": true}
+{"id": "5ac3891f554299741d48a284", "model": "qwen2.5:3b", "plain": "no", "answer": "P3S2", "citations": ["P6S4"], "valid_json": true}
+{"id": "5ae5d008554299546bf82f7d", "model": "qwen2.5:3b", "plain": "StubHub Center", "answer": "<short answer>", "citations": ["P7S4", "P9S2"], "valid_json": true}
+{"id": "5a78bd9b554299078472774a", "model": "qwen2.5:3b", "plain": "British", "answer": "British", "citations": ["P9S3", "P1S1"], "valid_json": true}
+{"id": "5ae72f75554299572ea5476c", "model": "qwen2.5:3b", "plain": "Back-to-Africa movement", "answer": "<short answer>", "citations": ["P8S2"], "valid_json": true}
+{"id": "5a81329655429926c1cdad0c", "model": "qwen2.5:3b", "plain": "VAQ-135", "answer": "VAQ-136", "citations": ["P3S2"], "valid_json": true}
+{"id": "5ae7a8d35542994a481bbdbb", "model": "qwen2.5:3b", "plain": "Dengeki Novel Prize", "answer": "Dengeki Novel Prize", "citations": ["P6S1", "P6S2", "P6S3", "P6S4", "P6S5", "P6S6", "P6S7", "P6S8"], "valid_json": true}
+{"id": "5abfc8675542993fe9a41e52", "model": "qwen2.5:3b", "plain": "McLaren Vale", "answer": "<short answer>", "citations": ["P7S4", "P7S6", "P7S5"], "valid_json": true}
+{"id": "5ac19b2c55429963665198b6", "model": "qwen2.5:3b", "plain": "Timanfaya National Park", "answer": "P9S2", "citations": ["P9S2"], "valid_json": true}
+{"id": "5abc00ff5542993f40c73c41", "model": "qwen2.5:3b", "plain": "Junior Eurovision Song Contest 2010", "answer": "P2S3", "citations": ["P2S2", "P2S3"], "valid_json": true}
+{"id": "5ab207f65542993be8fa98b8", "model": "qwen2.5:3b", "plain": "Preston", "answer": "<short answer>", "citations": ["P6S1"], "valid_json": true}
+{"id": "5ae165aa5542997b2ef7d1d1", "model": "qwen2.5:3b", "plain": "extreme metal", "answer": "extreme metal", "citations": ["P6S1", "P1S1"], "valid_json": true}
+{"id": "5abd27ba5542993062266ba7", "model": "qwen2.5:3b", "plain": "Banjo", "answer": "banjo", "citations": ["P1S1", "P1S3", "P3S1"], "valid_json": true}
+{"id": "5abb9ad4554299642a094abe", "model": "qwen2.5:3b", "plain": "Battle of Qala-i-Jangi", "answer": "<short answer>", "citations": ["P10S3"], "valid_json": true}
+{"id": "5ae4be5c5542995ad6573e3a", "model": "qwen2.5:3b", "plain": "Johnny Russell", "answer": "Johnny Russell", "citations": ["P1S1", "P3S1", "P5S1", "P6S1", "P7S1", "P8S1", "P10S1"], "valid_json": true}
+{"id": "5adec5055542995534e8c707", "model": "qwen2.5:3b", "plain": "PokerStars", "answer": "<short answer>", "citations": ["P10S2"], "valid_json": true}
+{"id": "5ae12a4b55429920d52342df", "model": "qwen2.5:3b", "plain": "Logar", "answer": "P3S2", "citations": ["P3S2"], "valid_json": true}
+{"id": "5ae0b0ab55429945ae959423", "model": "qwen2.5:3b", "plain": "the hardest player", "answer": "<short answer>", "citations": ["P6S2"], "valid_json": true}
+{"id": "5ab736a65542992aa3b8c7db", "model": "qwen2.5:3b", "plain": "PopLlama Records", "answer": "Mystery Girl", "citations": ["P8S1", "P8S2"], "valid_json": true}
+{"id": "5adfc8cf554299603e4183ad", "model": "qwen2.5:3b", "plain": "Matthieu Vaxivi\u00e8re", "answer": "<short answer>", "citations": ["P7S1", "P9S1"], "valid_json": true}
+{"id": "5ae0ee2c5542993d6555eca3", "model": "qwen2.5:3b", "plain": "Stephanie Plum", "answer": "<short answer>", "citations": ["P3S2"], "valid_json": true}
+{"id": "5abe3c7555429965af743ea5", "model": "qwen2.5:3b", "plain": "Tompkinsville", "answer": "Tompkinsville, Kentucky", "citations": ["P3S1", "P3S2"], "valid_json": true}
+{"id": "5ab3b2fb554299753aec59af", "model": "qwen2.5:3b", "plain": "1828", "answer": "<short answer>", "citations": ["P3S1"], "valid_json": true}
+{"id": "5a82930655429966c78a6a5e", "model": "qwen2.5:3b", "plain": "2015 UCF Knights football team", "answer": "P3S2", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a71148b5542994082a3e567", "model": "qwen2.5:3b", "plain": "2,615", "answer": "P10S2", "citations": ["P10S2"], "valid_json": true}
+{"id": "5ac0e064554299012d1db64e", "model": "qwen2.5:3b", "plain": "Albania", "answer": "Albania", "citations": ["P7S1", "P7S2"], "valid_json": true}
+{"id": "5a77388e55429966f1a36cb1", "model": "qwen2.5:3b", "plain": "Danna Paola", "answer": "Danna Paola", "citations": ["P4S1", "P4S2"], "valid_json": true}
+{"id": "5a79311755429970f5fffe67", "model": "qwen2.5:3b", "plain": "1962", "answer": "<short answer>", "citations": ["P10S1", "P10S2"], "valid_json": true}
+{"id": "5a866fa855429960ec39b6a5", "model": "qwen2.5:3b", "plain": "Snow White", "answer": "Never Let Me Go", "citations": ["P5S2"], "valid_json": true}
+{"id": "5ae33bdc5542992f92d8225e", "model": "qwen2.5:3b", "plain": "SpongeBob SquarePants 4D", "answer": "P3S2", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a77c8905542995d831812ce", "model": "qwen2.5:3b", "plain": "Levi Weeks", "answer": "Levi Weeks", "citations": ["P3S1", "P8S2"], "valid_json": true}
+{"id": "5ab4314955429942dd415ecd", "model": "qwen2.5:3b", "plain": "4080", "answer": "40 ft", "citations": ["P6S2"], "valid_json": true}
+{"id": "5a7199725542994082a3e88f", "model": "qwen2.5:3b", "plain": "Texas Highways", "answer": "<short answer>", "citations": ["P1S1", "P2S1"], "valid_json": true}
+{"id": "5ae328f45542991a06ce993c", "model": "qwen2.5:3b", "plain": "KBS2", "answer": "<short answer>", "citations": ["<SENTENCE ID>", "..."], "valid_json": true}
+{"id": "5ae7766455429952e35ea920", "model": "qwen2.5:3b", "plain": "Australia", "answer": "<short answer>", "citations": ["P6S1"], "valid_json": true}
+{"id": "5adc8ab05542994d58a2f642", "model": "qwen2.5:3b", "plain": "Louisville", "answer": "Louisville", "citations": ["P1S3", "P4S1", "P9S1"], "valid_json": true}
+{"id": "5ab72a035542993667793f5c", "model": "qwen2.5:3b", "plain": "Douglas SBD Dauntless", "answer": "Douglas SBD Dauntless", "citations": ["P4S2", "P8S1"], "valid_json": true}
+{"id": "5adc0e395542996e685252c1", "model": "qwen2.5:3b", "plain": "No", "answer": "P3S2", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a88d6df554299206df2b377", "model": "qwen2.5:3b", "plain": "The Lorax", "answer": "P6S3", "citations": ["P6S3"], "valid_json": true}
+{"id": "5a806cdf5542996402f6a508", "model": "qwen2.5:3b", "plain": "University of Vienna", "answer": "University of Vienna", "citations": ["P8S2", "P8S3", "P8S4", "P9S6"], "valid_json": true}
+{"id": "5a8f38fa55429924144829f5", "model": "qwen2.5:3b", "plain": "Panthers or tigers", "answer": "Panthers or tigers", "citations": ["P5S1", "P5S2"], "valid_json": true}
+{"id": "5a83972f5542996488c2e46d", "model": "qwen2.5:3b", "plain": "William Shakespeare", "answer": "William Shakespeare", "citations": ["P7S1", "P7S2"], "valid_json": true}
+{"id": "5a8b4d5e5542995d1e6f135c", "model": "qwen2.5:3b", "plain": "19th", "answer": "<short answer>", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a8bbb8c5542995d1e6f142e", "model": "qwen2.5:3b", "plain": "Pakistani", "answer": "P3S2", "citations": ["P3S2"], "valid_json": true}
+{"id": "5ae27b535542996483e649b6", "model": "qwen2.5:3b", "plain": "Guns N' Roses", "answer": "Guns N' Roses", "citations": ["P4S1"], "valid_json": true}
+{"id": "5a8d9e0f554299441c6ba015", "model": "qwen2.5:3b", "plain": "Vaisakhi List", "answer": "Smeep Kang", "citations": ["P9S1", "P4S1"], "valid_json": true}
+{"id": "5adf8fe55542993344016d0f", "model": "qwen2.5:3b", "plain": "Bedknobs and Broomsticks", "answer": "Bedknobs and Broomsticks", "citations": ["P4S1", "P4S2"], "valid_json": true}
+{"id": "5ab90a2055429916710eb0ea", "model": "qwen2.5:3b", "plain": "Philadelphia", "answer": "Philadelphia", "citations": ["P2S2"], "valid_json": true}
+{"id": "5ac2ae4155429921a00ab030", "model": "qwen2.5:3b", "plain": "Pru Goward", "answer": "P9S2", "citations": ["P9S2"], "valid_json": true}
+{"id": "5a76fe7b5542994aec3b71b2", "model": "qwen2.5:3b", "plain": "Princeton University", "answer": "Harvard University", "citations": ["P9S2"], "valid_json": true}
+{"id": "5ade66dd55429975fa854ebe", "model": "qwen2.5:3b", "plain": "Kingdom of Prussia", "answer": "Kaiserliche Marine", "citations": ["P6S4", "P8S4"], "valid_json": true}
+{"id": "5a8aed1755429950cd6afbf1", "model": "qwen2.5:3b", "plain": "No", "answer": "P9S1", "citations": ["P9S1"], "valid_json": true}
+{"id": "5a77857155429949eeb29ebf", "model": "qwen2.5:3b", "plain": "Rock & Roll Over Tour", "answer": "<short answer>", "citations": ["P3S4"], "valid_json": true}
+{"id": "5abc0a5d5542993f40c73c64", "model": "qwen2.5:3b", "plain": "yes", "answer": "yes", "citations": ["P8S1", "P8S2"], "valid_json": true}
+{"id": "5abaa954554299232ef4a362", "model": "qwen2.5:3b", "plain": "yes", "answer": "yes", "citations": ["P3S2", "P9S1"], "valid_json": true}
+{"id": "5a871e265542991e771816d1", "model": "qwen2.5:3b", "plain": "Robert Norton Noyce", "answer": "Robert Norton Noyce", "citations": ["P2S2"], "valid_json": true}
+{"id": "5a8671e95542994775f60763", "model": "qwen2.5:3b", "plain": "Stan Lee", "answer": "Stan Lee", "citations": ["P4S1", "P4S2"], "valid_json": true}
+{"id": "5ab4ec2755429942dd415fa6", "model": "qwen2.5:3b", "plain": "CIT Group", "answer": "<short answer>", "citations": ["P9S3", "P3S2"], "valid_json": true}
+{"id": "5a7b55bc55429927d897bf98", "model": "qwen2.5:3b", "plain": "20", "answer": "20", "citations": ["P4S2"], "valid_json": true}
+{"id": "5ae685fd5542996d980e7bda", "model": "qwen2.5:3b", "plain": "India Today", "answer": "India Today", "citations": ["P5S5"], "valid_json": true}
+{"id": "5ac322c95542995ef918c117", "model": "qwen2.5:3b", "plain": "The General", "answer": "<short answer>", "citations": ["P1S3"], "valid_json": true}
+{"id": "5add5ac95542992200553ace", "model": "qwen2.5:3b", "plain": "Peter O'Toole", "answer": "<short answer>", "citations": ["P5S2"], "valid_json": true}
+{"id": "5ade0fb95542997545bbbe39", "model": "qwen2.5:3b", "plain": "2844 km", "answer": "P6S1", "citations": ["P6S1"], "valid_json": true}
+{"id": "5abd7d0c55429924427fd010", "model": "qwen2.5:3b", "plain": "musicology", "answer": "P3S2", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a887bc0554299206df2b2b6", "model": "qwen2.5:3b", "plain": "16", "answer": "16", "citations": ["P4S3"], "valid_json": true}
+{"id": "5a72c9e85542991f9a20c595", "model": "qwen2.5:3b", "plain": "writer", "answer": "writer", "citations": ["P10S1", "P5S1"], "valid_json": true}
+{"id": "5ae50c345542993aec5ec11f", "model": "qwen2.5:3b", "plain": "Bambi, A Life in the Woods", "answer": "Bambi, a Life in the Woods", "citations": ["P5S2"], "valid_json": true}
+{"id": "5addda1b5542992200553b55", "model": "qwen2.5:3b", "plain": "Polish", "answer": "W\u0142adys\u0142aw Szpilman", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a8ce584554299585d9e375c", "model": "qwen2.5:3b", "plain": "Jaffrey", "answer": "Jaffrey", "citations": ["P2S1", "P7S2"], "valid_json": true}
+{"id": "5a8c72545542995e66a475f3", "model": "qwen2.5:3b", "plain": "Grave Digger", "answer": "<short answer>", "citations": ["P3S1", "P3S2"], "valid_json": true}
+{"id": "5ab529965542990594ba9d1e", "model": "qwen2.5:3b", "plain": "Trump Plaza Hotel and Casino", "answer": "P8S4", "citations": ["P8S4"], "valid_json": true}
+{"id": "5ab23d8a55429970612095c9", "model": "qwen2.5:3b", "plain": "Hollywood, Florida", "answer": "P3S1", "citations": ["P3S1"], "valid_json": true}
+{"id": "5a778a8e5542992a6e59deca", "model": "qwen2.5:3b", "plain": "William Fichter", "answer": "William Fichtner", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a8f51185542992414482a3d", "model": "qwen2.5:3b", "plain": "1", "answer": "20", "citations": ["P6S2"], "valid_json": true}
+{"id": "5abe34095542993f32c2a088", "model": "qwen2.5:3b", "plain": "30 years", "answer": "1994", "citations": ["P3S2"], "valid_json": true}
+{"id": "5abbe40555429931dba145cd", "model": "qwen2.5:3b", "plain": "Shihad", "answer": "<short answer>", "citations": ["P6S1", "P4S1"], "valid_json": true}
+{"id": "5ab7fbbb5542990e739ec7b0", "model": "qwen2.5:3b", "plain": "Bazhong", "answer": "P1S1", "citations": ["P1S1", "P8S2"], "valid_json": true}
+{"id": "5ae614215542992663a4f254", "model": "qwen2.5:3b", "plain": "Sarah Joy Brown", "answer": "Tia Carrere", "citations": ["P7S1", "P6S1"], "valid_json": true}
+{"id": "5a79cd665542994bb94570bf", "model": "qwen2.5:3b", "plain": "Mike Shinoda", "answer": "P3S2", "citations": ["P4S2"], "valid_json": true}
+{"id": "5ab28a87554299449642c8ec", "model": "qwen2.5:3b", "plain": "P5S5", "answer": "<short answer>", "citations": ["P5S4"], "valid_json": true}
+{"id": "5ab85c8d55429934fafe6d84", "model": "qwen2.5:3b", "plain": "Austria Wien", "answer": "Raphael Holzhauser (born 16 February 1993 in Wiener Neustadt) is an Austrian football midfielder who plays for Austria Wien.", "citations": ["P3S1"], "valid_json": true}
+{"id": "5ae254565542992decbdccbb", "model": "qwen2.5:3b", "plain": "1959", "answer": "1959", "citations": ["P7S1"], "valid_json": true}
+{"id": "5adfbca255429942ec259b2c", "model": "qwen2.5:3b", "plain": "1970s", "answer": "<short answer>", "citations": ["P3S2", "P6S1"], "valid_json": true}
+{"id": "5ae60ea9554299546bf8304e", "model": "qwen2.5:3b", "plain": "August", "answer": "August", "citations": ["P3S3"], "valid_json": true}
+{"id": "5abfa9745542997ec76fd426", "model": "qwen2.5:3b", "plain": "The Big Bang Theory", "answer": "<short answer>", "citations": ["P7S2"], "valid_json": true}
+{"id": "5ae67def5542991bbc9760f3", "model": "qwen2.5:3b", "plain": "Dubai International Airport", "answer": "<short answer>", "citations": ["P6S1"], "valid_json": true}
+{"id": "5ab73b2e5542993667793f9b", "model": "qwen2.5:3b", "plain": "1963", "answer": "1963", "citations": ["P10S2"], "valid_json": true}
+{"id": "5a8f47a55542997ba9cb3219", "model": "qwen2.5:3b", "plain": "Jennie-O", "answer": "Jennie-O", "citations": ["P3S2", "P5S1"], "valid_json": true}
+{"id": "5ab98d70554299753720f82f", "model": "qwen2.5:3b", "plain": "franchise", "answer": "open", "citations": ["P1S4", "P2S1"], "valid_json": true}
+{"id": "5a8463545542990548d0b2a3", "model": "qwen2.5:3b", "plain": "supervisor of the royal works", "answer": "<short answer>", "citations": ["P6S3", "P9S1"], "valid_json": true}
+{"id": "5ae4d1a355429913cc204513", "model": "qwen2.5:3b", "plain": "T. J. Lavin", "answer": "<short answer>", "citations": ["P3S1", "P3S2"], "valid_json": true}
+{"id": "5ab1ec725542993be8fa9883", "model": "qwen2.5:3b", "plain": "Ulli Lommel", "answer": "Ulli Lommel", "citations": ["P8S2", "P8S3"], "valid_json": true}
+{"id": "5abccda855429965836004a4", "model": "qwen2.5:3b", "plain": "12:00", "answer": "P8S6", "citations": ["P8S6"], "valid_json": true}
+{"id": "5ab67bd355429954757d32f2", "model": "qwen2.5:3b", "plain": "New York Giants", "answer": "<short answer>", "citations": ["P8S1", "P8S2"], "valid_json": true}
+{"id": "5ab8f53355429916710eb0d1", "model": "qwen2.5:3b", "plain": "P\u00e9ter Hal\u00e1sz", "answer": "<short answer>", "citations": ["P1S3", "P10S1"], "valid_json": true}
+{"id": "5ab9379a554299753720f79d", "model": "qwen2.5:3b", "plain": "Purbanchal University", "answer": "P3S2", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a72df8d5542992359bc31b4", "model": "qwen2.5:3b", "plain": "Sebastian Shaw", "answer": "<short answer>", "citations": ["P4S2"], "valid_json": true}
+{"id": "5abd648155429933744ab7ac", "model": "qwen2.5:3b", "plain": "The Hertz Corporation", "answer": "<short answer>", "citations": ["P10S2"], "valid_json": true}
+{"id": "5a81537355429926c1cdad20", "model": "qwen2.5:3b", "plain": "Eastern Conference", "answer": "<short answer>", "citations": ["P4S2"], "valid_json": true}
+{"id": "5ae09d6155429945ae9593d4", "model": "qwen2.5:3b", "plain": "dark comedy-drama", "answer": "dark comedy-drama", "citations": ["P8S2"], "valid_json": true}
+{"id": "5a7a6ec05542990783324f49", "model": "qwen2.5:3b", "plain": "poetry", "answer": "The New Criterion", "citations": ["P3S1", "..."], "valid_json": true}
+{"id": "5ae352285542994393b9e685", "model": "qwen2.5:3b", "plain": "1975", "answer": "<short answer>", "citations": ["P6S1", "P7S4"], "valid_json": true}
+{"id": "5a74adb455429916b01641c6", "model": "qwen2.5:3b", "plain": "The Ladder", "answer": "P3S2", "citations": ["P2S1"], "valid_json": true}
+{"id": "5add64065542995b365fab25", "model": "qwen2.5:3b", "plain": "Both are poets", "answer": "romantic communist", "citations": ["P7S3"], "valid_json": true}
+{"id": "5ab97a315542996be2020517", "model": "qwen2.5:3b", "plain": "Philip Mark Quast", "answer": "<short answer>", "citations": ["P2S2", "P8S2"], "valid_json": true}
+{"id": "5ae7473f5542991bbc9761d2", "model": "qwen2.5:3b", "plain": "44300", "answer": "P3S3", "citations": ["P3S3"], "valid_json": true}
+{"id": "5ac538025542996feb3fea41", "model": "qwen2.5:3b", "plain": "Charlene Tse", "answer": "Joey Wong", "citations": ["P3S1"], "valid_json": true}
+{"id": "5ade18df5542990dbb2f7f53", "model": "qwen2.5:3b", "plain": "CTV", "answer": "<short answer>", "citations": ["P3S2"], "valid_json": true}
+{"id": "5ac19ff35542991316484b61", "model": "qwen2.5:3b", "plain": "The Graveyard Book", "answer": "P1S2", "citations": ["P1S2"], "valid_json": true}
+{"id": "5ab2a1f35542997061209677", "model": "qwen2.5:3b", "plain": "Anthony Lynn", "answer": "Anthony Lynn", "citations": ["P6S1", "P7S4"], "valid_json": true}
+{"id": "5ab5cedf554299488d4d9a34", "model": "qwen2.5:3b", "plain": "160", "answer": "1860", "citations": ["P9S2"], "valid_json": true}
+{"id": "5a7b68a75542997c3ec97153", "model": "qwen2.5:3b", "plain": "123", "answer": "<short answer>", "citations": ["P3S3"], "valid_json": true}
+{"id": "5ab6a2be554299710c8d1f08", "model": "qwen2.5:3b", "plain": "Nebo Zovyot", "answer": "<short answer>", "citations": ["P6S1"], "valid_json": true}
+{"id": "5ae72fd95542991e8301cbb4", "model": "qwen2.5:3b", "plain": "1903", "answer": "1903", "citations": ["P2S2"], "valid_json": true}
+{"id": "5a81b7205542990a1d231e79", "model": "qwen2.5:3b", "plain": "28 years", "answer": "25", "citations": ["P3S1", "P3S2"], "valid_json": true}
+{"id": "5ae52bc75542992663a4f12d", "model": "qwen2.5:3b", "plain": "Seoul, South Korea", "answer": "P6S3", "citations": ["P6S3"], "valid_json": true}
+{"id": "5ae73c065542991e8301cc18", "model": "qwen2.5:3b", "plain": "Numb (Rihanna song)", "answer": "Unapologetic", "citations": ["P8S1", "P8S2"], "valid_json": true}
+{"id": "5a7a1b165542996c55b2dd10", "model": "qwen2.5:3b", "plain": "Margaret Landon", "answer": "P8S1", "citations": ["P8S1"], "valid_json": true}
+{"id": "5ac2381355429951e9e684a9", "model": "qwen2.5:3b", "plain": "P8S1", "answer": "P8S1", "citations": ["P8S1"], "valid_json": true}
+{"id": "5add3aaa5542992ae4cec500", "model": "qwen2.5:3b", "plain": "Zaire", "answer": "<short answer>", "citations": ["P1S1", "P1S2"], "valid_json": true}
+{"id": "5ab4bea15542990594ba9cae", "model": "qwen2.5:3b", "plain": "Dublin", "answer": "<short answer>", "citations": ["P1S3", "P9S2"], "valid_json": true}
+{"id": "5adbd60855429944faac2377", "model": "qwen2.5:3b", "plain": "Edmund White", "answer": "Edmund White", "citations": ["P7S1", "P10S1"], "valid_json": true}
+{"id": "5ab5cc4a554299637185c61b", "model": "qwen2.5:3b", "plain": "Wayne Wang", "answer": "P7S1", "citations": ["P7S1"], "valid_json": true}
+{"id": "5ade02d05542997545bbbe0d", "model": "qwen2.5:3b", "plain": "Republican", "answer": "Republican", "citations": ["P8S2"], "valid_json": true}
+{"id": "5abb61735542993f40c73aef", "model": "qwen2.5:3b", "plain": "Pat Conroy", "answer": "Pat Conroy", "citations": ["P1S1", "P4S1"], "valid_json": true}
+{"id": "5a838fcd5542992ef85e2305", "model": "qwen2.5:3b", "plain": "Pharrell Williams", "answer": "Pharrell", "citations": ["P6S1"], "valid_json": true}
+{"id": "5abc3c545542993a06baf89f", "model": "qwen2.5:3b", "plain": "Mexico", "answer": "Mexico", "citations": ["P9S1"], "valid_json": true}
+{"id": "5a8f75e6554299458435d635", "model": "qwen2.5:3b", "plain": "Rome", "answer": "Rome", "citations": ["P3S7"], "valid_json": true}
+{"id": "5ac52f8e5542996feb3fea14", "model": "qwen2.5:3b", "plain": "Melbourne", "answer": "<short answer>", "citations": ["P1S2", "P1S3"], "valid_json": true}
+{"id": "5a886364554299206df2b24b", "model": "qwen2.5:3b", "plain": "Us3", "answer": "Us3", "citations": ["P1S1", "P1S2", "P1S3", "P1S4", "P1S5", "P1S6", "P1S7"], "valid_json": true}
+{"id": "5abba3b1554299642a094aed", "model": "qwen2.5:3b", "plain": "no", "answer": "no", "citations": ["P3S1", "P3S2"], "valid_json": true}
+{"id": "5ae226bd5542994d89d5b379", "model": "qwen2.5:3b", "plain": "13 May 2018", "answer": "<short answer>", "citations": ["P3S5"], "valid_json": true}
+{"id": "5ac37dd6554299218029dbdb", "model": "qwen2.5:3b", "plain": "yes", "answer": "P1S1", "citations": ["P1S2"], "valid_json": true}
+{"id": "5ab82bbb5542990e739ec84c", "model": "qwen2.5:3b", "plain": "Ceratophyllum", "answer": "Ceratophyllum", "citations": ["P2S1", "P4S1"], "valid_json": true}
+{"id": "5add22bc5542992ae4cec49f", "model": "qwen2.5:3b", "plain": "Bardney", "answer": "Bardney", "citations": ["P3S1", "P5S1"], "valid_json": true}
+{"id": "5ab678f455429954757d32d3", "model": "qwen2.5:3b", "plain": "Loch Shiel", "answer": "Loch Shiel", "citations": ["P10S3"], "valid_json": true}
+{"id": "5ae274dd5542996483e649ad", "model": "qwen2.5:3b", "plain": "Mumbai", "answer": "Mumbai", "citations": ["P2S2"], "valid_json": true}
+{"id": "5ae7308d5542991e8301cbb8", "model": "qwen2.5:3b", "plain": "Nero", "answer": "<short answer>", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a8f73455542997ba9cb3269", "model": "qwen2.5:3b", "plain": "University of Texas at Austin", "answer": "University of Texas at Austin", "citations": ["P7S1", "P7S2"], "valid_json": true}
+{"id": "5ab2c6d955429916697740c3", "model": "qwen2.5:3b", "plain": "yes", "answer": "yes", "citations": ["P3S2", "P6S1"], "valid_json": true}
+{"id": "5a7fac0055429969796c1b1b", "model": "qwen2.5:3b", "plain": "Cigar store Indian", "answer": "<cigar store Indian>", "citations": ["P7S1", "P7S2", "P7S3", "P7S4"], "valid_json": true}
+{"id": "5a8750945542996432c57264", "model": "qwen2.5:3b", "plain": "yoga teacher", "answer": "yoga teacher", "citations": ["P9S1"], "valid_json": true}
+{"id": "5ae409d955429970de88d89d", "model": "qwen2.5:3b", "plain": "Richard Street", "answer": "<short answer>", "citations": ["P1S2", "P3S2"], "valid_json": true}
+{"id": "5a84e0a45542991dd0999e11", "model": "qwen2.5:3b", "plain": "Wicked Twister", "answer": "<short answer>", "citations": ["P6S2", "P9S1"], "valid_json": true}
+{"id": "5a7150c75542994082a3e7be", "model": "qwen2.5:3b", "plain": "86112", "answer": "<short answer>", "citations": ["P4S2"], "valid_json": true}
+{"id": "5a734acf5542991f9a20c6ec", "model": "qwen2.5:3b", "plain": "Jim Kerr", "answer": "<short answer>", "citations": ["P5S4", "P9S1"], "valid_json": true}
+{"id": "5a7be1ab5542997c3ec972a9", "model": "qwen2.5:3b", "plain": "UFOs", "answer": "<short answer>", "citations": ["P3S2"], "valid_json": true}
+{"id": "5ac3d9135542995c82c4ac4c", "model": "qwen2.5:3b", "plain": "729", "answer": "Nelson", "citations": ["P5S2"], "valid_json": true}
+{"id": "5ae71f06554299572ea54708", "model": "qwen2.5:3b", "plain": "Ferdinand Magellan", "answer": "Ferdinand Magellan", "citations": ["P4S2", "P8S1"], "valid_json": true}
+{"id": "5abf11d45542997719eab660", "model": "qwen2.5:3b", "plain": "Canada", "answer": "P2S3", "citations": ["P2S3"], "valid_json": true}
+{"id": "5ab5035b5542996a3a969ff8", "model": "qwen2.5:3b", "plain": "Germany", "answer": "Germany", "citations": ["P7S2"], "valid_json": true}
+{"id": "5ae2661d554299495565da60", "model": "qwen2.5:3b", "plain": "Kansas", "answer": "Kansas", "citations": ["P10S2", "P9S1", "P9S2"], "valid_json": true}
+{"id": "5ab9753055429970cfb8eb0b", "model": "qwen2.5:3b", "plain": "Saw II", "answer": "Saw II", "citations": ["P5S4"], "valid_json": true}
+{"id": "5ab721325542992aa3b8c7a2", "model": "qwen2.5:3b", "plain": "Psych", "answer": "Psych", "citations": ["P7S1", "P7S2", "P7S3", "P7S4"], "valid_json": true}
+{"id": "5a8c30f6554299240d9c20d1", "model": "qwen2.5:3b", "plain": "no", "answer": "P1S3", "citations": ["P2S1"], "valid_json": true}
+{"id": "5a7f87755542994857a76769", "model": "qwen2.5:3b", "plain": "Australian", "answer": "Australian", "citations": ["P6S3"], "valid_json": true}
+{"id": "5a84807d554299123d8c2278", "model": "qwen2.5:3b", "plain": "Major General", "answer": "Philosopher", "citations": ["P9S3"], "valid_json": true}
+{"id": "5adcdf455542994ed6169c11", "model": "qwen2.5:3b", "plain": "Royal Air Force", "answer": "Hawker Hurricane and No. 1455 (Fighter) Flight", "citations": ["P3S1", "P6S1"], "valid_json": true}
+{"id": "5ab6d04c554299710c8d1f70", "model": "qwen2.5:3b", "plain": "Lardizabalaceae", "answer": "Lardizabalaceae", "citations": ["P1S1", "P2S1"], "valid_json": true}
+{"id": "5ab587ad5542992aa134a34b", "model": "qwen2.5:3b", "plain": "Neil Gaiman", "answer": "<short answer>", "citations": ["P6S1"], "valid_json": true}
+{"id": "5ab8ae585542991b5579efd8", "model": "qwen2.5:3b", "plain": "1912", "answer": "1912", "citations": ["P8S1"], "valid_json": true}
+{"id": "5ae0a5825542993d6555ebdf", "model": "qwen2.5:3b", "plain": "No", "answer": "no", "citations": ["P3S2", "P9S2"], "valid_json": true}
+{"id": "5ae3d4345542992f92d82387", "model": "qwen2.5:3b", "plain": "Mollie King", "answer": "Mollie King", "citations": ["P4S1", "P4S2", "P4S3"], "valid_json": true}
+{"id": "5ab7f1b65542991d322237d3", "model": "qwen2.5:3b", "plain": "Rudolf Abel", "answer": "Rudolf Abel", "citations": ["P8S1", "P8S2"], "valid_json": true}
+{"id": "5ae2bba35542992decbdcd89", "model": "qwen2.5:3b", "plain": "A Hard Day's Night", "answer": "<short answer>", "citations": ["P4S4"], "valid_json": true}
+{"id": "5ab2d9f1554299545a2cfac9", "model": "qwen2.5:3b", "plain": "Art Brut", "answer": "<short answer>", "citations": ["P3S2"], "valid_json": true}
+{"id": "5abc0ba05542996583600409", "model": "qwen2.5:3b", "plain": "Adelaide City", "answer": "Adelaide City", "citations": ["P6S1"], "valid_json": true}
+{"id": "5ac4c0fc5542997ea680cab1", "model": "qwen2.5:3b", "plain": "Napoleon III", "answer": "Napoleon III", "citations": ["P1S1", "P2S3"], "valid_json": true}
+{"id": "5a734db15542994cef4bc523", "model": "qwen2.5:3b", "plain": "Lili Chookasian", "answer": "<short answer>", "citations": ["P8S1", "P4S1"], "valid_json": true}
+{"id": "5ae406f055429970de88d874", "model": "qwen2.5:3b", "plain": "Chicago Slovak", "answer": "Chicago Slovaks", "citations": ["P8S1", "P8S5"], "valid_json": true}
+{"id": "5a86f2fb554299211dda2b64", "model": "qwen2.5:3b", "plain": "Ian Fleming", "answer": "Ian Fleming", "citations": ["P8S1", "P9S1"], "valid_json": true}
+{"id": "5a88fa9e5542993b751ca8de", "model": "qwen2.5:3b", "plain": "Chicago Bears", "answer": "P3S2", "citations": ["P3S2"], "valid_json": true}
+{"id": "5ab4f7fc5542991779162d43", "model": "qwen2.5:3b", "plain": "Volta", "answer": "Volta", "citations": ["P3S3"], "valid_json": true}
+{"id": "5ae306115542992decbdcdc4", "model": "qwen2.5:3b", "plain": "Spamarama", "answer": "Spamarama", "citations": ["P10S1"], "valid_json": true}
+{"id": "5a77cb335542997042120b3a", "model": "qwen2.5:3b", "plain": "John John Florence", "answer": "John John Florence", "citations": ["P3S2"], "valid_json": true}
+{"id": "5ab32fc355429969a97a80fa", "model": "qwen2.5:3b", "plain": "Emory University", "answer": "P1S2", "citations": ["P1S2", "P3S1"], "valid_json": true}
+{"id": "5adcc3ed5542994d58a2f6c4", "model": "qwen2.5:3b", "plain": "Brooklyn Grange", "answer": "<short answer>", "citations": ["P4S2"], "valid_json": true}
+{"id": "5ade0fbb5542995b365fabfb", "model": "qwen2.5:3b", "plain": "cat", "answer": "cat", "citations": ["P2S3"], "valid_json": true}
+{"id": "5ae1801955429901ffe4aec4", "model": "qwen2.5:3b", "plain": "Battle Creek, Michigan", "answer": "<short answer>", "citations": ["P3S2"], "valid_json": true}
+{"id": "5ab91b6c55429934fafe6e5f", "model": "qwen2.5:3b", "plain": "DS Virgin Racing", "answer": "DS Virgin Racing", "citations": ["P6S1", "P6S2"], "valid_json": true}
+{"id": "5a8463d05542990548d0b2a5", "model": "qwen2.5:3b", "plain": "Shari Shattuck", "answer": "Shari Shattuck", "citations": ["P1S2", "P1S3"], "valid_json": true}
+{"id": "5ab465095542991751b4d75a", "model": "qwen2.5:3b", "plain": "For the sedan variant of the car, see Volvo S40. The question seems to be referring to the Volvo S40, not the V50. The Volvo S40 was marketed and produced by Volvo Cars from 1995 to 2012.", "answer": "<short answer>", "citations": ["P2S1"], "valid_json": true}
+{"id": "5a7e1f5655429965cec5ea81", "model": "qwen2.5:3b", "plain": "Stephen Ireland", "answer": "Stephen Ireland", "citations": ["P1S2", "P5S1"], "valid_json": true}
+{"id": "5ab28b395542993be8fa9941", "model": "qwen2.5:3b", "plain": "Tobias Sammet", "answer": "Tobias Sammet", "citations": ["P6S1", "P9S1"], "valid_json": true}
+{"id": "5ae4c01e55429913cc2044f3", "model": "qwen2.5:3b", "plain": "Captain John Underhill", "answer": "Peter Stuyvesant", "citations": ["P3S6"], "valid_json": true}
+{"id": "5ade9c9c5542997c77adee8c", "model": "qwen2.5:3b", "plain": "Storm Over the Nile", "answer": "<short answer>", "citations": ["P4S1", "P4S2"], "valid_json": true}
+{"id": "5a75e06155429976ec32bc60", "model": "qwen2.5:3b", "plain": "Sarah Palin", "answer": "Sarah Palin", "citations": ["P9S3"], "valid_json": true}
+{"id": "5ac39df8554299741d48a2b6", "model": "qwen2.5:3b", "plain": "yes", "answer": "yes", "citations": ["P1S1", "P2S1"], "valid_json": true}
+{"id": "5a84c01e5542991dd0999dd6", "model": "qwen2.5:3b", "plain": "934 to 1000", "answer": "<short answer>", "citations": ["P6S2", "P6S3"], "valid_json": true}
+{"id": "5ae82ae555429952e35eaa71", "model": "qwen2.5:3b", "plain": "Clint Eastwood Jr.", "answer": "P4S2", "citations": ["P4S2"], "valid_json": true}
+{"id": "5a8cefc155429941ae14df55", "model": "qwen2.5:3b", "plain": "roman \u00e0 clef", "answer": "<Roman \u00e0 clef>", "citations": ["P3S1", "P3S2"], "valid_json": true}
+{"id": "5a77bef05542992a6e59dfaf", "model": "qwen2.5:3b", "plain": "Katherine Harris", "answer": "Kenneth Hand", "citations": ["P3S2"], "valid_json": true}
+{"id": "5a7f404a55429930675136dd", "model": "qwen2.5:3b", "plain": "New York City", "answer": "<short answer>", "citations": ["P3S2"], "valid_json": true}
+{"id": "5adfa12c554299025d62a301", "model": "qwen2.5:3b", "plain": "yes", "answer": "P3S4", "citations": ["P7S1"], "valid_json": true}
+{"id": "5ae588cb55429960a22e0300", "model": "qwen2.5:3b", "plain": "Cryptanthus", "answer": "Cryptanthus", "citations": ["P3S2", "P7S2"], "valid_json": true}
+{"id": "5a9064c755429916514e74a6", "model": "qwen2.5:3b", "plain": "Benny", "answer": "Benny", "citations": ["P8S1"], "valid_json": true}
+{"id": "5a7b9fac554299294a54aa2f", "model": "qwen2.5:3b", "plain": "Mehran University of Engineering and Technology", "answer": "Mehran University of Engineering and Technology", "citations": ["P9S1"], "valid_json": true}

@@ -1,0 +1,134 @@
+{
+ "llama3.1:8b": {
+  "n": 200,
+  "em_plain": 0.5,
+  "em_cite": 0.515,
+  "f1_plain": 0.6396125541125541,
+  "f1_cite": 0.632814935064935,
+  "em_cite_minus_plain_ci": [
+   -0.03,
+   0.055
+  ],
+  "valid_json": 1.0,
+  "bad_ids": 0.005,
+  "mean_cited": 1.6,
+  "cite_p": 0.72625,
+  "cite_r": 0.46725,
+  "cite_f1": 0.543952380952381,
+  "correct_without_gold_citation": 0.04,
+  "check_coverage": 0.815,
+  "em_when_passed": 0.5276073619631901,
+  "em_when_failed": 0.4594594594594595,
+  "by_type": {
+   "bridge": {
+    "n": 163,
+    "em_cite": 0.50920245398773,
+    "cite_f1": 0.5163014899211218
+   },
+   "comparison": {
+    "n": 37,
+    "em_cite": 0.5405405405405406,
+    "cite_f1": 0.6657657657657658
+   }
+  }
+ },
+ "llama3.2:3b": {
+  "n": 200,
+  "em_plain": 0.4,
+  "em_cite": 0.44,
+  "f1_plain": 0.5138122710622711,
+  "f1_cite": 0.5567579365079365,
+  "em_cite_minus_plain_ci": [
+   0.0,
+   0.085
+  ],
+  "valid_json": 0.995,
+  "bad_ids": 0.02,
+  "mean_cited": 2.515,
+  "cite_p": 0.5015952380952381,
+  "cite_r": 0.48741666666666666,
+  "cite_f1": 0.4734126984126984,
+  "correct_without_gold_citation": 0.03,
+  "check_coverage": 0.775,
+  "em_when_passed": 0.4645161290322581,
+  "em_when_failed": 0.35555555555555557,
+  "by_type": {
+   "bridge": {
+    "n": 163,
+    "em_cite": 0.43558282208588955,
+    "cite_f1": 0.465726945174798
+   },
+   "comparison": {
+    "n": 37,
+    "em_cite": 0.4594594594594595,
+    "cite_f1": 0.5072715572715573
+   }
+  }
+ },
+ "qwen2.5:3b": {
+  "n": 200,
+  "em_plain": 0.41,
+  "em_cite": 0.195,
+  "f1_plain": 0.5202242055330291,
+  "f1_cite": 0.24925,
+  "em_cite_minus_plain_ci": [
+   -0.28,
+   -0.155
+  ],
+  "valid_json": 1.0,
+  "bad_ids": 0.025,
+  "mean_cited": 1.57,
+  "cite_p": 0.46922619047619046,
+  "cite_r": 0.29991666666666666,
+  "cite_f1": 0.34791666666666665,
+  "correct_without_gold_citation": 0.045,
+  "check_coverage": 0.38,
+  "em_when_passed": 0.3815789473684211,
+  "em_when_failed": 0.08064516129032258,
+  "by_type": {
+   "bridge": {
+    "n": 163,
+    "em_cite": 0.19631901840490798,
+    "cite_f1": 0.3328220858895705
+   },
+   "comparison": {
+    "n": 37,
+    "em_cite": 0.1891891891891892,
+    "cite_f1": 0.4144144144144144
+   }
+  }
+ },
+ "qwen2.5:7b": {
+  "n": 200,
+  "em_plain": 0.5,
+  "em_cite": 0.51,
+  "f1_plain": 0.6251626984126984,
+  "f1_cite": 0.6236248196248196,
+  "em_cite_minus_plain_ci": [
+   -0.025,
+   0.04512499999999932
+  ],
+  "valid_json": 1.0,
+  "bad_ids": 0.02,
+  "mean_cited": 1.7,
+  "cite_p": 0.6629166666666666,
+  "cite_r": 0.46425,
+  "cite_f1": 0.5239761904761905,
+  "correct_without_gold_citation": 0.03,
+  "check_coverage": 0.75,
+  "em_when_passed": 0.5533333333333333,
+  "em_when_failed": 0.38,
+  "by_type": {
+   "bridge": {
+    "n": 163,
+    "em_cite": 0.49693251533742333,
+    "cite_f1": 0.49219982471516216
+   },
+   "comparison": {
+    "n": 37,
+    "em_cite": 0.5675675675675675,
+    "cite_f1": 0.663963963963964
+   }
+  }
+ }
+}
