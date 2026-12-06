@@ -40,10 +40,14 @@ def run_model(model: str, examples: List[Dict], plain: Dict[str, str], out_dir: 
             if ex["id"] in done:
                 continue
             ctx, q = D.render(ex), ex["question"]
-            j = _answer(ask(model, SYSTEM, JSON_ONLY.format(context=ctx, question=q), True))
-            cf = parse_cited(ask(model, SYSTEM, CITE_FIRST.format(context=ctx, question=q), True))
-            ans = plain[ex["id"]]
-            ts = parse_cited(ask(model, SYSTEM, CITE_GIVEN.format(context=ctx, question=q, answer=ans), True))
+            try:
+                j = _answer(ask(model, SYSTEM, JSON_ONLY.format(context=ctx, question=q), True))
+                cf = parse_cited(ask(model, SYSTEM, CITE_FIRST.format(context=ctx, question=q), True))
+                ans = plain[ex["id"]]
+                ts = parse_cited(ask(model, SYSTEM, CITE_GIVEN.format(context=ctx, question=q, answer=ans), True))
+            except Exception as e:   # server error: skip for now; the next run retries this question
+                print(f"  {model}: {ex['id']} skipped ({e})", flush=True)
+                continue
             f.write(json.dumps({"id": ex["id"], "model": model, "json_only": j,
                                 "cite_first": cf, "two_step": {**ts, "answer": ans}}) + "\n"); f.flush()
             if k % 10 == 0:

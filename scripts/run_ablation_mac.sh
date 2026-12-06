@@ -6,6 +6,8 @@ cd "$(dirname "$0")/.."
 curl -s http://localhost:11434/api/tags >/dev/null || { echo "Start Ollama first (open the Ollama app)."; exit 1; }
 git pull -q
 PYTHONPATH=src python3 -m pytest -q
+# Two passes: the second retries any question the server failed on in the first.
+PYTHONPATH=src python3 -m groundeval.ablation --n 200
 PYTHONPATH=src python3 -m groundeval.ablation --n 200
 git add results/ablation
 git commit -qm "Ablation results: JSON only, cite first, two-step" && git push -q && echo "Pushed."
