@@ -63,11 +63,42 @@ Full table, including F1, formatting failures and the split by question type: `r
 correct paraphrases; the gold supporting sentences are the minimum evidence, so a sensible extra citation lowers
 precision. Model sizes are small and quantised (Ollama defaults).
 
-## Ablation (in progress)
-The citation prompt changes three things at once: JSON output, a second task, and the order (answer before evidence).
-`groundeval.ablation` separates them on the same 200 questions: **JSON only** (no citations), **cite first** (evidence
-listed before the answer) and **two-step** (the plain answer is fixed, then the model cites it). Results:
-`results/ablation/summary.md`.
+## Ablation: why did qwen2.5:3b break?
+
+The citation prompt changes three things at once: JSON output, a second task (citing), and the order (answer, then
+evidence). `groundeval.ablation` separates them on the same 200 questions and models: **JSON only** (no citations),
+**cite first** (evidence listed before the answer) and **two-step** (the plain answer is fixed, then the model is asked
+to cite it). Exact match against the plain answer, paired bootstrap interval; one qwen2.5:3b question failed twice on
+the server and is left out for that model (n = 199).
+
+| Model | EM answer only | JSON only | Answer then cite (main run) | Cite then answer |
+|---|---|---|---|---|
+| llama3.1:8b | 0.500 | 0.515 [−0.030, +0.060] | 0.515 [−0.030, +0.055] | 0.495 [−0.060, +0.050] |
+| qwen2.5:7b | 0.500 | 0.540 [+0.005, +0.080] | 0.510 [−0.025, +0.045] | 0.530 [−0.010, +0.070] |
+| llama3.2:3b | 0.400 | 0.430 [−0.015, +0.075] | 0.440 [+0.000, +0.085] | 0.420 [−0.035, +0.075] |
+| **qwen2.5:3b** | 0.407 | 0.407 [−0.040, +0.040] | **0.191 [−0.281, −0.151]** | 0.407 [−0.050, +0.050] |
+
+| Model | Citation F1: answer then cite / cite then answer / two-step | Passes check: same order |
+|---|---|---|
+| llama3.1:8b | 0.544 / 0.517 / 0.563 | 82% / 70% / 80% |
+| qwen2.5:7b | 0.524 / 0.616 / 0.559 | 75% / 74% / 70% |
+| llama3.2:3b | 0.473 / 0.466 / 0.455 | 78% / 57% / 71% |
+| qwen2.5:3b | 0.346 / 0.372 / 0.411 | 38% / 53% / 54% |
+
+Full table: `results/ablation/summary.md`.
+
+**What the ablation shows**
+1. **JSON is not the cause.** Asking qwen2.5:3b for JSON without citations leaves its accuracy unchanged (0.407).
+2. **Neither is the extra task.** When the same model lists its evidence *first* and then answers, accuracy is also
+   unchanged (0.407).
+3. **The order is the cause.** Only "answer first, then list evidence" in one reply breaks it (0.191). A small model
+   that commits to an answer before it has looked at the evidence, and is then asked to justify it, changes the answer
+   itself. For this model the fix is free: ask for the evidence before the answer.
+4. **Citing a fixed answer is the most reliable way to get citations from small models.** The two-step setting gives
+   qwen2.5:3b its best citation F1 (0.411, up from 0.346) without touching the answer, and is the best or close to the
+   best for the 8B model too.
+5. **No setting helps every model**: qwen2.5:7b cites best when evidence comes first (0.616), llama3.1:8b when the
+   answer is fixed (0.563). The prompt order is a model-specific choice that has to be tested, not assumed.
 
 ## Run
 ```bash
