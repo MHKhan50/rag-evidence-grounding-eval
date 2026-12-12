@@ -43,6 +43,8 @@ Models: qwen2.5:3b, llama3.2:3b, qwen2.5:7b and llama3.1:8b, through Ollama.
 | llama3.2:3b | 0.400 | 0.440 | +0.040 [+0.000, +0.085] | 0.502 | 0.487 | 0.473 | 77.5% | 0.465 | 0.356 |
 | qwen2.5:3b | 0.410 | 0.195 | −0.215 [−0.280, −0.155] | 0.469 | 0.300 | 0.348 | 38.0% | 0.382 | 0.081 |
 
+![Effect of asking for citations, and citation F1](figures/citations.png)
+
 Full table, including F1, formatting failures and the split by question type: `results/summary.md`.
 
 **What the numbers say**
