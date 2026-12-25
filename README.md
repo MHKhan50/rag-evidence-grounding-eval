@@ -1,6 +1,7 @@
 # RAG Evidence Grounding Eval
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128619.svg)](https://doi.org/10.5281/zenodo.25128619)
+[![tests](https://github.com/MHKhan50/rag-evidence-grounding-eval/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/rag-evidence-grounding-eval/actions/workflows/tests.yml)
 
 **When a small local model answers from retrieved paragraphs, does it cite the sentences that actually support the
 answer? And can a cheap check in code catch the answers that are not grounded?**
