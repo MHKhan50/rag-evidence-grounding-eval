@@ -119,6 +119,11 @@ Outputs: `results/raw/<model>.jsonl` (every reply: question id, answers, citatio
 - Gao et al. (2023). Enabling large language models to generate text with citations (ALCE). EMNLP.
 - Liu, Zhang and Liang (2023). Evaluating verifiability in generative search engines. Findings of EMNLP.
 
+## Datasets, models and demos
+
+- Citation replies (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/rag-citation-replies-hotpotqa>
+- Citation replies (Hugging Face): <https://huggingface.co/datasets/MHkhan50/rag-citation-replies-hotpotqa>
+
 ## Licence and citation
 Code: MIT. See `CITATION.cff`. HotpotQA keeps its own licence (CC BY-SA 4.0).
 
