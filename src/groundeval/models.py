@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 import time
 import urllib.request
-from typing import Dict, Optional
+from typing import Dict
 
 URL = "http://localhost:11434/api/chat"
 

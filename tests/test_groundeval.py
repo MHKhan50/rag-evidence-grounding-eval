@@ -1,6 +1,7 @@
 import json
 
-from groundeval import data as D, metrics as M
+from groundeval import data as D
+from groundeval import metrics as M
 from groundeval.models import parse_cited
 from groundeval.run import run_model, summarise
 

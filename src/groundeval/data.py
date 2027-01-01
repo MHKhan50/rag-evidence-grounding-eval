@@ -36,7 +36,7 @@ def fetch(n: int, out: str = "data/hotpot_sample.jsonl", seed: int = 2026) -> st
     try:
         raw = json.loads(urllib.request.urlopen(OFFICIAL, timeout=300).read())
     except Exception:
-        from datasets import load_dataset                     # fallback: pip install --user datasets
+        from datasets import load_dataset  # fallback: pip install --user datasets
         raw = list(load_dataset("hotpotqa/hotpot_qa", "distractor", split="validation"))
     raw = sorted(raw, key=lambda e: e.get("_id") or e.get("id"))
     pick = random.Random(seed).sample(range(len(raw)), n)
