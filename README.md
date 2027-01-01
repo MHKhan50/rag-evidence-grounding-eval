@@ -12,6 +12,13 @@ Retrieval-augmented answers are trusted because they come "with sources". This p
 models that run locally. It uses HotpotQA, where every question comes with ten paragraphs (two relevant, eight
 distractors) and the exact supporting sentences are annotated.
 
+## Install and run
+
+```bash
+pip install -e .
+python -m pytest -q
+```
+
 ## Data
 **HotpotQA**, distractor setting, dev set (Yang et al., 2018, EMNLP; CC BY-SA 4.0): a fixed random sample of 200
 questions (seed 2026). The data is downloaded on first use into `data/` and not committed. Every sentence is shown to
